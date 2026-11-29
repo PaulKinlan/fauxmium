@@ -22,13 +22,13 @@
     "url": "git@github.com:PaulKinlan/fauxmium.git"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.118",
-    "@ai-sdk/google": "^3.0.124",
-    "@ai-sdk/groq": "^3.0.66",
-    "@ai-sdk/openai": "^3.0.114",
-    "ai": "^6.0.286",
-    "dotenv": "^17.4.2",
-    "puppeteer": "^24.19.0",
-    "yargs": "^18.0.0"
+    "@ai-sdk/anthropic": "^4.0.110",
+    "@ai-sdk/google": "^4.0.128",
+    "@ai-sdk/groq": "^4.0.88",
+    "@ai-sdk/openai": "^4.0.125",
+    "ai": "^7.0.183",
+    "dotenv": "^18.0.10",
+    "puppeteer": "^25.19.0",
+    "yargs": "^18.2.0"
   }
 }
